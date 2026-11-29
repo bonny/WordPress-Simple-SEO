@@ -9,11 +9,11 @@ Stable tag: 1.5.0
 License: GPLv2
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-The SEO basics: a title, a description and a "don't index" checkbox for every page. Small, fast, and no upsell banners all over your admin.
+Convention before configuration: the SEO basics with sensible defaults, and a title, description and "don't index" box per page when you need them.
 
 == Description ==
 
-Three fields on every post and page:
+A distraction free SEO plugin: no dashboard, no scores, no "Go Pro" banners. Just three fields on every post and page:
 
 - **SEO title.** The title in search results and the browser tab. Your headline says "About us", search results say "About us: small batch coffee from Stockholm".
 - **Meta description.** The summary search engines often show under the title.
@@ -31,7 +31,7 @@ No plugin makes a page rank. Good content does. Simple SEO hands search engines 
 
 Simple SEO is old. Like really old. It arrived on WordPress.org in August 2010 (seven weeks before Yoast SEO!). Of the SEO plugins still maintained today, only All in One SEO is older. Then it slept from 2012 to 2026.
 
-I woke it up mostly for myself: I wanted the SEO basics on my own sites without a plugin that asks for attention every time I log in. It grows when I need something on my own sites, but it stays small and fast on purpose.
+It's a plugin tailored for me: I wanted the SEO basics on my own sites without a plugin that asks for attention every time I log in. It grows when I need something on my own sites, but it stays small and fast on purpose.
 
 No big company or investors, just one developer: me, the guy behind [Simple History](https://simple-history.com/). With both active, every SEO change is logged: who, when, and what it said before. I also make [CMS Tree Page View](https://wordpress.org/plugins/cms-tree-page-view/), and the two work together too. If Simple SEO saves you time, [a donation](https://eskapism.se/sida/donate/) keeps it going.
 
